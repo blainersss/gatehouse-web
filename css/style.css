@@ -335,6 +335,11 @@ section{
     opacity: 0.25;
 }
 
+.phone.is-used .ring-remaining,
+.phone.is-expired .ring-remaining{
+    stroke: var(--grey);
+}
+
 .countdown{
     font-weight: 800;
     font-variation-settings: "wdth" 112;
