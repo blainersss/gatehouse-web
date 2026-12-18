@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gatehouse | About us</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="logo" href="index.html">
+                <img src="assets/favicon.svg" alt="" width="32" height="32">
+                Gatehouse
+            </a>
+            <button class="nav-toggle" type="button">Menu</button>
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">`</a></li>
+                    <li><a href="about-us.html" aria-current="page">About us</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-head">
+            <div class="wrap">`
+                <h1>About us</h1>
+                <p>We are a team of six final year students building Gatehouse: a secure, phone-based way into university labs and libraries</p>
+                <p>
+                    Access cards get lost, lent or copied. Shared PINS travel faster than they can be changed.
+                    Plain QR codes are easy to screenshot and forward.
+                    We set out to build an entry system where the person at the door has to be the person the code was issued to,
+                    without making entry slower or asking users to give up their privacy.
+                </p>
+            </div>
+        </section>
+
+        <section class="alternate-section">
+            <div class="wrap">
+                <div>
+                    <h2 id="goals-title">Our goals for Gatehouse</h2>
+                    <p>These are the target we design, build and test against</p>
+                </div>
+                <ul class="goals">
+                    <li>
+                        <h3>Prove who is at the door</h3>
+                        <p>
+                            A QR code is only issued after the phone's own biometrics check, 
+                            using a key locked inside the phone's secure hardware.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Make copied codes useless</h3>
+                        <p>
+                            Every code is signed, expires after 30 seconds and only works once. 
+                            A screenshot, replay or edited code is refused.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Keep personal data to a minimum</h3>
+                        <p>
+                            Biometric data never leaves the user's phone. ID images are encrypted and deleted within 30 days of a decision,
+                            in line with Singapore's PDPA.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Access and bookings in one app</h3>
+                        <p>
+                            One app covers permissions, opening hours and room bookings, 
+                            so administrators manage a single system instead of several.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Intuitive design</h3>
+                        <p>
+                            Our target is a code on a screen within seconds of the biometric check, 
+                            and a simple error message detailing the reason for access denial.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Show our security reasoning</h3>
+                        <p>
+                            We are documenting a formal threat analysis of the system, 
+                            so every protection can be traced to the attack it stops.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div>
+                    <h2 id="team-title">The team</h2>
+                    <p>
+                        We worked in three pairs, one for each part of the system, 
+                        and share the backend between us.
+                    </p>
+                </div>
+                <div class="teams">
+                    <article class="team">
+                        <h3>Admin team</h3>
+                        <p>User approval, permissions, facilities, opening hours, security settings and logs</p>
+                        <ul class="members">
+                            <li>Ang Zi Yi</li>
+                            <li>Tey Kai Hong</li>
+                        </ul>
+                    </article>
+                    <article class="team">
+                        <h3>Controller team</h3>
+                        <p>The entrance scanner, QR signing and checking, and the threat analysis</p>
+                        <ul class="members">
+                            <li>Chong Jing Ming</li>
+                            <li>Xie Xiaoye</li>
+                        </ul>
+                    </article>
+                    <article class="team">
+                        <h3>Mobile team</h3>
+                        <p>Registration, login, biometric setup, the access QR and room bookings</p>
+                        <ul class="members">
+                            <li>Seng Zi Xi</li>
+                            <li>Tan Kuok Jonn</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="alternate-section">
+            <div class="wrap">
+                <h2 id="timeline-title">Where the project is now</h2>
+                <ol class="timeline">
+                    <li class="timeline-list"><span class="done">Done</span><p>Research, requirements and system design</p></li>
+                    <li class="timeline-list">19 December 2026<p>Prototype demonstration and presentation</p></li>
+                    <li class="timeline-list">February 2027<p>Complete the project</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="get-in-touch">
+            <div class="wrap">
+                <div>
+                    <h2>Interested in trying it?</h2>
+                    <p>We're looking for a library or lab willing to run a trial with us</p>
+                </div>
+                <a class="button" href="contact-us.html">Get in touch</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="year">2026</span> Gatehouse. An FYP prototype</p>
+            <p><a href="about-us.html">About us</a> <a href="contact-us.html">Contact us</a></p>
+        </div>
+    </footer>
+    
+    <script src="js/functions.js"></script>
+</body>
+</html>

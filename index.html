@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gatehouse | Phone-based facility access</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="logo" href="index.html">
+                <img src="assets/favicon.svg" width="32" height="32">
+                Gatehouse
+            </a>
+            <button class="nav-toggle" type="button">Menu</button>
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about-us.html">About us</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="demo">
+            <div class="wrap">
+                <div>
+                    <h1>Your phone is the key, your fingerprint turns it</h1>
+                    <p>
+                        Gatehouse replaces access cards with an app on your phone.
+                        Confirm it's you with your fingerprint, the app shows a QR code, 
+                        and you scan it at the door.
+                        Each code is valid for 30 seconds and can only be used once.
+                    </p>
+                    <p>
+                        So there's no card to lose and no PIN going around a group chat.
+                    </p>
+                    <div class="actions">
+                        <a class="button" href="contact-us.html">Request a demo</a>
+                    </div>
+                    <p><small>
+                        Gatehouse is a working prototype our team built for our final year project
+                    </small></p>
+                </div>
+
+                <div class="door-demo" id="door-demo">
+                    <p class="door-caption">Try it out:</p>
+                    <div class="phone">
+                        <div class="qr-holder">
+                            <svg class="ring" viewBox="0 0 168 168">
+                                <circle class="ring-track" cx="84" cy="84" r="78" fill="none" stroke-width="6"/>
+                                <circle class="ring-remaining" cx="84" cy="84" r="78" fill="none" stroke-width="6" stroke-linecap="round"/>
+                            </svg>
+                            <svg class="qr" viewBox="-1 -1 27 27"></svg>
+                        </div>
+                        <p class="countdown">Expires in 30secs</p>
+                    </div>
+                    <p class="door-alert">Door locked. Waiting for a code.</p>
+                    <div class="door-buttons">
+                        <button class="button" type="button" data-action="scan">Scan QR at door</button>
+                        <button class="button quiet" type="button" data-action="new">Get new QR code</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="alternate-section">
+            <div class="wrap">
+                <div>
+                    <h2 id="how-title">How it works</h2>
+                    <p>
+                        For the user, getting in takes four steps. 
+                        Each one has a check behind it so that a stolen device or a screenshotted code isn't enough to open the door
+                    </p>
+                    <div>
+                        <ol class="access-steps">
+                            <li>
+                                <h3>Register</h3>
+                                <p>Sign up in the app and upload a photo of your ID. A system administrator reviews it and approves your account.</p>
+                            </li>
+                            <li>
+                                <h3>Set up biometrics</h3>
+                                <p>The app creates a key on your phone that only works after a fingerprint check.</p>
+                            </li>
+                            <li>
+                                <h3>Open your access QR</h3>
+                                <p>Tap 'Display Access QR' and scan your fingerprint. The server sends back a signed code that's valid for 30 seconds.</p>
+                            </li>
+                            <li>
+                                <h3>Scan at the door</h3>
+                                <p>The camera at the door reads the code and sends it back to the server to check. If it passes, the door unlocks.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap split">
+                <div>
+                    <h2>What the server checks on each scan</h2>
+                    <p>Neither the phone nor the door camera decides whether access is approved; the server does. If any of the checks on this list fail, the door stays locked.</p>
+                    <p>Admins can update who has access, opening hours and which rooms need a prior booking.</p>
+                </div>
+                <ul class="checks-list">
+                    <li>
+                        <strong>Valid signature</strong>
+                        <span>The code was issued by Gatehouse and hasn't been altered</span>
+                    </li>
+                    <li>
+                        <strong>QR not expired</strong>
+                        <span>It was generated within the time limit</span>
+                    </li>
+                    <li>
+                        <strong>QR not used</strong>
+                        <span>Each QR code only works once</span></li>
+                    <li>
+                        <strong>Active device and account</strong>
+                        <span>If an account is suspended or a device is deregistered, its codes stop working immediately</span></li>
+                    <li>
+                        <strong>User's permissions</strong>
+                        <span>A user is granted access only if they have the required permissions and within opening hours</span>
+                    </li>
+                    <li>
+                        <strong>Booking (if required)</strong>
+                        <span>For rooms that require prior bookings, we check that too</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="alternate-section">
+            <div class="wrap">
+                <h2>Who it's for</h2>
+                <div class="target-audience">
+                    <div>
+                        <h3>Students and staff</h3>
+                        <p>
+                            Register, book rooms and get access all from one app, 
+                            with no card that can be easily lost. If you're refused entry, the apps explains why.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Facility Administrators</h3>
+                        <p>
+                            Approve new users, manage room permissions and opening hours, 
+                            and revoke access when needed. All entries and denied attempts are logged in the system.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Privacy and IT teams</h3>
+                        <p>
+                            Fingerprint data stay on the user's phone and are never sent to Gatehouse. 
+                            ID images are stored encrypted and deleted within 30 days of the application being approved or rejected.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="get-in-touch">
+            <div class="wrap">
+                <div>
+                    <h2>Interested in trying it?</h2>
+                    <p>We're looking for a library or lab willing to run a trial with us</p>
+                </div>
+                <a class="button" href="contact-us.html">Get in touch</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="year">2026</span> Gatehouse. An FYP prototype</p>
+            <p><a href="about-us.html">About us</a> <a href="contact-us.html">Contact us</a></p>
+        </div>
+    </footer>
+
+    <script src="js/functions.js"></script>
+</body>
+</html>

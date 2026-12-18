@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gatehouse | Contact us</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="logo" href="index.html">
+                <img src="assets/favicon.svg" width="32" height="32">
+                Gatehouse
+            </a>
+            <button class="nav-toggle" type="button">Menu</button>
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About us</a></li>
+                    <li><a href="contact-us.html" aria-current="page">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Contact us</h1>
+                <p>
+                    Questions about Gatehouse, interest in a trial, or ideas for working together: 
+                    send us a message and we will reply by email
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="wrap contact-layout">
+                <form id="contact-form" class="form" novalidate>
+                    <div class="field">
+                        <label for="name">Your name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required>
+                        <p class="error" id="name-error"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
+                        <p class="error" id="email-error"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="organisation">Organisation (optional)</label>
+                        <input id="organisation" name="organisation" type="text" autocomplete="organization">
+                    </div>
+
+                    <div class="field">
+                        <label for="topic">What is your enquiry about?</label>
+                        <select id="topic" name="topic" required>
+                            <option value="">Choose one</option>
+                            <option>Apply for Gatehouse trial</option>
+                            <option>How Gatehouse works?</option>
+                            <option>Privacy and data protection</option>
+                            <option>Partnership opportunities</option>
+                            <option>Something else</option>
+                        </select>
+                        <p class="error" id="topic-error"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <p class="hint" id="message-hint">
+                            Tell use about your facility or question. 
+                            Please do not include private information.
+                        </p>
+                        <textarea id="message" name="message" maxlength="2000" required></textarea>
+                        <p class="error" id="message-error"></p>
+                    </div>
+
+                    <div class="field">
+                        <div class="check">
+                            <input id="consent" name="consent" type="checkbox" required>
+                            <label for="consent">I agree that the Gatehouse team may use my name and email only to reply to this enquiry</label>
+                        </div>
+                        <p class="error" id="consent-error"></p>
+                    </div>
+
+                    <p class="form-status" id="form-status"></p>
+
+                    <div>
+                        <button class="button" type="submit">Send enquiry</button>
+                    </div>
+                </form>
+
+                <aside class="aside">
+                    <h3>Running a library or lab?</h3>
+                    <p>
+                        Tell us roughly how many entrances and users you have and how access works today. 
+                        That would help us determine whether a trial would fit.
+                    </p>
+                    <h3>What happens to your message?</h3>
+                    <p>
+                        We use your details only to answer you, and do not add you to any mailing list.
+                    </p>
+                    <h3>A student project</h3>
+                    <p>
+                        Gatehouse is currently still in its prototype phase, so it is not yet for sale. 
+                        We are happy to talk about trials and next steps.
+                    </p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="year">2026</span> Gatehouse. An FYP prototype</p>
+            <p><a href="about-us.html">About us</a> <a href="contact-us.html">Contact us</a></p>
+        </div>
+    </footer>
+    
+    <script src="js/functions.js"></script>
+    <script src="js/contact-us.js"></script>
+</body>
+</html>
